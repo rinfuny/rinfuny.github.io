@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link rel="stylesheet" href="css/style.css">
+    <title>first project</title>
+</head>
+<body>
+    <div class="container">
+         <header class="header">
+            <div class="header__logo">
+                <img src="img/sign.png" alt="logo">
+                <p class="header__logo__name">Видеосервис</p>               
+            </div>
+            <form class="header__search">
+                <input class="header__search-txt" type="text" placeholder="Поиск...">
+                <input class="header__search-btn" type="button" value="Найти">
+            </form>
+            <form>
+                <input onclick="window.location.href = 'log.html';" class="header__auth-btn" type="button" value="Войти">
+            </form>
+        </header>
+        <main>
+            <nav class="nav">
+                <a class="nav__a" href="index.html">Фильмы</a>
+                <a class="nav__a" href="channels.html">Телеканалы</a>
+            </nav>
+        </main>
+        <div class="channels">
+        <div class="first">
+            <div class="first__logo">
+                <img src="img/first.png" alt="Первый канал">
+            </div>
+            <div class="channel__info">
+                <p class="channel__name">Первый канал</p>
+                <p class="channel__film channel__film--active">
+                   <span class="channel__time">13:00</span>Новости (с субтитрами)
+                   </p>
+                   <p class="channel__film">
+                    <span class="channel__time">14:00</span>Давай поженимся
+                   </p>
+                   <p class="channel__film">
+                     <span class="channel__time">15:00</span>Другие новости 
+                   </p>
+            </div>
+        </div>
+        <div class="first">
+            <div class="first__logo">
+                <img src="img/2x2.png" alt="2x2">
+            </div>
+            <div class="channel__info">
+                <p class="channel__name">2x2</p>
+                <p class="channel__film channel__film--active">
+                   <span class="channel__time">13:00</span>МУЛЬТ ТВ. Сезон 4, 7 серия
+                   </p>
+                   <p class="channel__film">
+                    <span class="channel__time">14:00</span>ПОДОЗРИТЕЛЬНАЯ СОВА. Сезон 7, 7 серия
+                   </p>
+                   <p class="channel__film">
+                     <span class="channel__time">15:00</span>БУРДАШЕВ. Сезон 1,20 серия 
+                   </p>
+            </div>
+        </div>
+        <div class="first">
+            <div class="first__logo">
+                <img src="img/rbk.png" alt="Первый канал">
+            </div>
+            <div class="channel__info">
+                <p class="channel__name">РБК</p>
+                <p class="channel__film channel__film--active">
+                   <span class="channel__time">13:00</span>ДЕНЬ. Горючая смесь: как бороться с суррогатом на АЗС
+                   </p>
+                   <p class="channel__film">
+                    <span class="channel__time">14:00</span>ДЕНЬ. Главные темы
+                   </p>
+                   <p class="channel__film">
+                     <span class="channel__time">15:00</span>Главные новости
+                   </p>
+            </div>
+        </div>
+        <div class="first">
+            <div class="first__logo">
+                <img src="img/amedia.png" alt="Первый канал">
+            </div>
+            <div class="channel__info">
+                <p class="channel__name">AMEDIA PREMIUM</p>
+                <p class="channel__film channel__film--active">
+                   <span class="channel__time">13:00</span>Клиент всегда мёртв
+                   </p>
+                   <p class="channel__film">
+                    <span class="channel__time">14:00</span>Голодные игры: Сойка-пересмешница. Часть I
+                   </p>
+                   <p class="channel__film">
+                     <span class="channel__time">15:00</span>Секс в большом городе
+                   </p>
+            </div>
+        </div>
+    </div>
+    </div>
+    <footer class="footer">
+        <div class="container footer-container">
+        <div class="footer__logo">
+            <img src="img/archer.png" alt="logo">
+        </div>
+        <div class="footer__info">
+            <p class="footer__info-adr">426057, Россия, Удмуртская Республика, г. Ижевск, ул. Карла Маркса, 246 (ДК «Металлург»)</p>
+            <p class="footer__info-adr">+7 (3412) 93-88-61, 43-29-29</p>
+            <a class="footer__info-a" href="https://htc-cs.ru">htc-cs.ru</a>
+        </div>
+        </div>
+    </footer>
+</body>
+</html>
